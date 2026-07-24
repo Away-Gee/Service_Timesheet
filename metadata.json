@@ -1,0 +1,10 @@
+{
+  "name": "Service Time Sheet",
+  "description": "App สำหรับทีมช่างกรอกข้อมูลการทำงาน ข้อมูลที่กรอกจะถูกจัดเรียงออกมาเป็นรายงาน และสามารถ Download PDF file หรือสั่งพิมพ์ได้เลย",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
